@@ -7,7 +7,11 @@
 	"authors": [
 		"Gahx"
 	],
-	"contact": {},
+	"contact": {
+		"homepage": "https://github.com/Gahx/crossvault",
+		"sources": "https://github.com/Gahx/crossvault",
+		"issues": "https://github.com/Gahx/crossvault/issues"
+	},
 	"license": "GPL-3.0-only",
 	"icon": "assets/crossvault/icon.png",
 	"environment": "*",
