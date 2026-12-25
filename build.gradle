@@ -1,0 +1,8 @@
+// Root project: only declares the Loom plugin so every version subproject
+// shares the same copy. The real build scripts are in versions/<mc>/.
+plugins {
+	// 26.x: Minecraft is unobfuscated, no remapping.
+	id 'net.fabricmc.fabric-loom' version "${loom_version}" apply false
+	// 1.21.1: obfuscated, remapped from Mojang's official names.
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}" apply false
+}

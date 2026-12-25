@@ -1,0 +1,8 @@
+{
+  "block.vault_terminal.unlock": { "subtitle": "subtitles.crossvault.vault_terminal.unlock", "sounds": ["crossvault:block/vault_terminal/unlock"] },
+  "block.vault_terminal.open":   { "subtitle": "subtitles.crossvault.vault_terminal.open",   "sounds": ["crossvault:block/vault_terminal/open"] },
+  "block.vault_terminal.close":  { "subtitle": "subtitles.crossvault.vault_terminal.close",  "sounds": ["crossvault:block/vault_terminal/close"] },
+  "block.vault_terminal.send":   { "subtitle": "subtitles.crossvault.vault_terminal.send",   "sounds": ["crossvault:block/vault_terminal/send"] },
+  "block.vault_terminal.locked": { "subtitle": "subtitles.crossvault.vault_terminal.locked", "sounds": ["crossvault:block/vault_terminal/locked"] },
+  "block.vault_terminal.hum":    { "subtitle": "subtitles.crossvault.vault_terminal.hum",    "sounds": ["crossvault:block/vault_terminal/hum"] }
+}

@@ -1,0 +1,164 @@
+{
+ "variants": {
+  "facing=north,state=empty": {
+   "model": "crossvault:block/vault_terminal_empty",
+   "y": 0
+  },
+  "facing=north,state=packed": {
+   "model": "crossvault:block/vault_terminal_packed",
+   "y": 0
+  },
+  "facing=north,state=open": {
+   "model": "crossvault:block/vault_terminal_open",
+   "y": 0
+  },
+  "facing=north,state=opening_1": {
+   "model": "crossvault:block/vault_terminal_opening_1",
+   "y": 0
+  },
+  "facing=north,state=opening_2": {
+   "model": "crossvault:block/vault_terminal_opening_2",
+   "y": 0
+  },
+  "facing=north,state=opening_3": {
+   "model": "crossvault:block/vault_terminal_opening_3",
+   "y": 0
+  },
+  "facing=north,state=opening_4": {
+   "model": "crossvault:block/vault_terminal_opening_4",
+   "y": 0
+  },
+  "facing=north,state=opening_5": {
+   "model": "crossvault:block/vault_terminal_opening_5",
+   "y": 0
+  },
+  "facing=north,state=opening_6": {
+   "model": "crossvault:block/vault_terminal_opening_6",
+   "y": 0
+  },
+  "facing=north,state=opening_7": {
+   "model": "crossvault:block/vault_terminal_opening_7",
+   "y": 0
+  },
+  "facing=east,state=empty": {
+   "model": "crossvault:block/vault_terminal_empty",
+   "y": 90
+  },
+  "facing=east,state=packed": {
+   "model": "crossvault:block/vault_terminal_packed",
+   "y": 90
+  },
+  "facing=east,state=open": {
+   "model": "crossvault:block/vault_terminal_open",
+   "y": 90
+  },
+  "facing=east,state=opening_1": {
+   "model": "crossvault:block/vault_terminal_opening_1",
+   "y": 90
+  },
+  "facing=east,state=opening_2": {
+   "model": "crossvault:block/vault_terminal_opening_2",
+   "y": 90
+  },
+  "facing=east,state=opening_3": {
+   "model": "crossvault:block/vault_terminal_opening_3",
+   "y": 90
+  },
+  "facing=east,state=opening_4": {
+   "model": "crossvault:block/vault_terminal_opening_4",
+   "y": 90
+  },
+  "facing=east,state=opening_5": {
+   "model": "crossvault:block/vault_terminal_opening_5",
+   "y": 90
+  },
+  "facing=east,state=opening_6": {
+   "model": "crossvault:block/vault_terminal_opening_6",
+   "y": 90
+  },
+  "facing=east,state=opening_7": {
+   "model": "crossvault:block/vault_terminal_opening_7",
+   "y": 90
+  },
+  "facing=south,state=empty": {
+   "model": "crossvault:block/vault_terminal_empty",
+   "y": 180
+  },
+  "facing=south,state=packed": {
+   "model": "crossvault:block/vault_terminal_packed",
+   "y": 180
+  },
+  "facing=south,state=open": {
+   "model": "crossvault:block/vault_terminal_open",
+   "y": 180
+  },
+  "facing=south,state=opening_1": {
+   "model": "crossvault:block/vault_terminal_opening_1",
+   "y": 180
+  },
+  "facing=south,state=opening_2": {
+   "model": "crossvault:block/vault_terminal_opening_2",
+   "y": 180
+  },
+  "facing=south,state=opening_3": {
+   "model": "crossvault:block/vault_terminal_opening_3",
+   "y": 180
+  },
+  "facing=south,state=opening_4": {
+   "model": "crossvault:block/vault_terminal_opening_4",
+   "y": 180
+  },
+  "facing=south,state=opening_5": {
+   "model": "crossvault:block/vault_terminal_opening_5",
+   "y": 180
+  },
+  "facing=south,state=opening_6": {
+   "model": "crossvault:block/vault_terminal_opening_6",
+   "y": 180
+  },
+  "facing=south,state=opening_7": {
+   "model": "crossvault:block/vault_terminal_opening_7",
+   "y": 180
+  },
+  "facing=west,state=empty": {
+   "model": "crossvault:block/vault_terminal_empty",
+   "y": 270
+  },
+  "facing=west,state=packed": {
+   "model": "crossvault:block/vault_terminal_packed",
+   "y": 270
+  },
+  "facing=west,state=open": {
+   "model": "crossvault:block/vault_terminal_open",
+   "y": 270
+  },
+  "facing=west,state=opening_1": {
+   "model": "crossvault:block/vault_terminal_opening_1",
+   "y": 270
+  },
+  "facing=west,state=opening_2": {
+   "model": "crossvault:block/vault_terminal_opening_2",
+   "y": 270
+  },
+  "facing=west,state=opening_3": {
+   "model": "crossvault:block/vault_terminal_opening_3",
+   "y": 270
+  },
+  "facing=west,state=opening_4": {
+   "model": "crossvault:block/vault_terminal_opening_4",
+   "y": 270
+  },
+  "facing=west,state=opening_5": {
+   "model": "crossvault:block/vault_terminal_opening_5",
+   "y": 270
+  },
+  "facing=west,state=opening_6": {
+   "model": "crossvault:block/vault_terminal_opening_6",
+   "y": 270
+  },
+  "facing=west,state=opening_7": {
+   "model": "crossvault:block/vault_terminal_opening_7",
+   "y": 270
+  }
+ }
+}

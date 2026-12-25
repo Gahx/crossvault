@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "crossvault",
+	"version": "${version}",
+	"name": "Cross-World Vault",
+	"description": "One vault shared by all your worlds. Skip the grind you've already done, and get new stuff without leaving the world you've built.",
+	"authors": [
+		"Gahx"
+	],
+	"contact": {},
+	"license": "GPL-3.0-only",
+	"icon": "assets/crossvault/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.crossvault.CrossVaultMod"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=${loader_version}",
+		"fabric-api": "*",
+		"minecraft": "${minecraft_dep}",
+		"java": ">=${java_version}"
+	}
+}

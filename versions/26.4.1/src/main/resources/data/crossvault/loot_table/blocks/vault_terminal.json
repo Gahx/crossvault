@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "crossvault:vault_terminal"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "crossvault:blocks/vault_terminal"
+}

@@ -1,0 +1,25 @@
+// Minecraft 26.3. Uses the 26.4.1 source, apart from the classes in
+// src/compat (block sounds aren't data-driven yet in 26.3).
+plugins {
+	id 'net.fabricmc.fabric-loom'
+}
+
+apply from: rootProject.file('gradle/common.gradle')
+
+def shared = rootProject.file('versions/26.4.1/src')
+sourceSets {
+	main {
+		java.srcDirs = [new File(shared, 'main/java'), file('src/compat/java')]
+		resources.srcDir new File(shared, 'main/resources')
+	}
+	gametest {
+		java.srcDirs = [new File(shared, 'gametest/java')]
+		resources.srcDirs = [new File(shared, 'gametest/resources')]
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}

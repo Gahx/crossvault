@@ -1,0 +1,15 @@
+// Minecraft 26.4.1. Its source (src/) is shared with the 26.3 build.
+plugins {
+	id 'net.fabricmc.fabric-loom'
+}
+
+apply from: rootProject.file('gradle/common.gradle')
+
+// src/compat holds the few classes that differ from 26.3.
+sourceSets.main.java.srcDir 'src/compat/java'
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}

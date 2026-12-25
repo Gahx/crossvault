@@ -1,0 +1,15 @@
+{
+	"schemaVersion": 1,
+	"id": "crossvault-gametest",
+	"version": "1.0.0",
+	"name": "Cross-World Vault game tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"net.crossvault.test.CrossVaultGameTests"
+		]
+	},
+	"depends": {
+		"crossvault": "*"
+	}
+}

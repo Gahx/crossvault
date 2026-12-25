@@ -1,0 +1,68 @@
+// Build settings shared by every version subproject. Applied from
+// versions/<mc>/build.gradle after the Loom plugin.
+
+version = "${project.mod_version}+${project.minecraft_version}"
+group = project.maven_group
+
+base {
+	archivesName = project.archives_base_name
+}
+
+sourceSets {
+	main {
+		// Art, sounds, lang, the recipe-unlock advancement and fabric.mod.json
+		// are identical for every version.
+		resources.srcDir rootProject.file('common')
+	}
+}
+
+// Ship the license text inside every jar.
+jar {
+	from(rootProject.file('LICENSE')) {
+		rename { "LICENSE_${project.archives_base_name}" }
+	}
+}
+
+processResources {
+	def props = [
+		version          : project.version,
+		minecraft_dep    : project.minecraft_dep,
+		java_version     : project.java_version,
+		loader_version   : project.loader_version,
+	]
+	inputs.properties props
+
+	filesMatching("fabric.mod.json") {
+		expand props
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = project.java_version as int
+}
+
+java {
+	withSourcesJar()
+	sourceCompatibility = JavaVersion.toVersion(project.java_version)
+	targetCompatibility = JavaVersion.toVersion(project.java_version)
+}
+
+// Headless in-game tests (src/gametest in each version). Not part of the
+// mod jar. ./gradlew :<mc>:runGameTest runs them; build runs them too.
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = "crossvault-gametest"
+		enableGameTests = true
+		enableClientGameTests = false
+		eula = true
+	}
+}
+
+// Copy the finished jar to the root build/libs, so all versions end up in one place.
+def finalJar = tasks.findByName('remapJar') ?: tasks.named('jar').get()
+def collectJar = tasks.register('collectJar', Copy) {
+	from finalJar
+	into rootProject.layout.buildDirectory.dir('libs')
+}
+tasks.named('assemble') { finalizedBy collectJar }

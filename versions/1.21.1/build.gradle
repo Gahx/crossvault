@@ -1,0 +1,16 @@
+// Minecraft 1.21.1. Has its own source: most of the APIs the 26.x code
+// uses (ValueInput/ValueOutput, Identifier, item/block ids in properties,
+// InteractionResult from Item.use, ...) don't exist yet in 1.21.1.
+// Still written with Mojang's names, remapped by Loom at build time.
+plugins {
+	id 'net.fabricmc.fabric-loom-remap'
+}
+
+apply from: rootProject.file('gradle/common.gradle')
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
