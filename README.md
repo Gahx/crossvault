@@ -21,9 +21,9 @@ Get the jar for your Minecraft version from the
 
 | Minecraft | Jar                           | Needs                                   |
 |-----------|-------------------------------|-----------------------------------------|
-| 26.4.1    | `crossvault-2.3.0+26.4.1.jar` | Fabric Loader 0.20.1+, Fabric API, Java 25 |
-| 26.3      | `crossvault-2.3.0+26.3.jar`   | Fabric Loader 0.20.1+, Fabric API, Java 25 |
-| 1.21.1    | `crossvault-2.3.0+1.21.1.jar` | Fabric Loader 0.20.1+, Fabric API, Java 21 |
+| 26.4.1    | `crossvault-1.0+26.4.1.jar` | Fabric Loader 0.20.1+, Fabric API, Java 25 |
+| 26.3      | `crossvault-1.0+26.3.jar`   | Fabric Loader 0.20.1+, Fabric API, Java 25 |
+| 1.21.1    | `crossvault-1.0+1.21.1.jar` | Fabric Loader 0.20.1+, Fabric API, Java 21 |
 
 1. Install [Fabric Loader](https://fabricmc.net/use/) for your Minecraft version.
 2. Put [Fabric API](https://modrinth.com/mod/fabric-api) for the same version in your `mods` folder.
